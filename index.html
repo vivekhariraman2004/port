@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vivek | Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <style>
+    /* Floating animation for icons */
+    @keyframes float {
+      0%,100%{transform:translateY(0);}
+      50%{transform:translateY(-10px);}
+    }
+    .float{animation:float 3s ease-in-out infinite;}
+  </style>
+</head>
+<body class="bg-white text-gray-900 scroll-smooth">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white shadow-md z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <!-- Fancy Animated Logo -->
+      <div class="w-14 h-14 flex items-center justify-center rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-3xl font-extrabold shadow-lg hover:scale-110 transition-transform duration-300 float" data-aos="zoom-in">
+        V
+      </div>
+      <ul class="flex gap-6 font-semibold">
+        <li><a href="#home" class="hover:text-indigo-600 transition-colors">Home</a></li>
+        <li><a href="#about" class="hover:text-indigo-600 transition-colors">About</a></li>
+        <li><a href="#education" class="hover:text-indigo-600 transition-colors">Education</a></li>
+        <li><a href="#projects" class="hover:text-indigo-600 transition-colors">Projects</a></li>
+        <li><a href="#achievements" class="hover:text-indigo-600 transition-colors">Achievements</a></li>
+        <li><a href="#skills" class="hover:text-indigo-600 transition-colors">Skills</a></li>
+        <li><a href="#internship" class="hover:text-indigo-600 transition-colors">Internship</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center pt-16" data-aos="fade-up">
+    <img src="C:\Users\vivek\OneDrive\Desktop\WhatsApp Image 2025-09-27 at 13.47.17_7e65f335.jpg" alt="Profile" class="w-40 h-40 rounded-full shadow-lg mb-6" data-aos="zoom-in" data-aos-delay="200">
+    <h1 class="text-5xl font-bold" data-aos="fade-right" data-aos-delay="400">Hello, I'm <span class="text-indigo-600">Vivek Hariraman</span></h1>
+    <p class="text-xl mt-3" data-aos="fade-left" data-aos-delay="600">Proactive Web Developer & Designer</p>
+    <div class="flex gap-5 mt-6 text-2xl">
+      <a href="mailto:vivekhariraman2004@gmail.com" class="text-indigo-600 hover:scale-125 transition-transform float" data-aos="fade-up" data-aos-delay="800"><i class="fas fa-envelope"></i></a>
+      <a href="https://linkedin.com/in/vivek2004" target="_blank" class="text-indigo-600 hover:scale-125 transition-transform float" data-aos="fade-up" data-aos-delay="1000"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/yourrepo" target="_blank" class="text-indigo-600 hover:scale-125 transition-transform float" data-aos="fade-up" data-aos-delay="1200"><i class="fab fa-github"></i></a>
+    </div>
+    <a href="resume.pdf" download class="mt-6 px-6 py-2 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 hover:scale-105 transition-all duration-300" data-aos="zoom-in" data-aos-delay="1400">Download Resume</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="container mx-auto max-w-3xl text-center">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="text-lg">
+        I'm Vivek Hariraman, a proactive web developer with hands-on experience in HTML, CSS, Tailwind, JavaScript, Django, and MySQL. 
+        I specialize in creating responsive, user-focused websites with attention to performance optimization and debugging. 
+        With MCA and BCA qualifications, I blend strong academic knowledge with practical skills. 
+        I am passionate about problem-solving and continuously enhancing my technical expertise through learning and experimentation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20" data-aos="fade-up">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Academic Qualification</h2>
+      <ul class="space-y-4 max-w-xl mx-auto text-left">
+        <li class="p-4 shadow rounded bg-gray-50 hover:scale-105 transition-transform">Postgraduate: MCA at Bishop Heber College, Tiruchirapalli (2024 - 2026) – 70% up to 2nd semester</li>
+        <li class="p-4 shadow rounded bg-gray-50 hover:scale-105 transition-transform">Undergraduate: BCA at St. Joseph’s College, Tiruchirapalli (2021 - 2024) – 69%</li>
+        <li class="p-4 shadow rounded bg-gray-50 hover:scale-105 transition-transform">HSC: Sir Sivaswamy Balavidhyalaya Matric Higher Sec. School, Thirukattupalli (2021) – 72.35%</li>
+        <li class="p-4 shadow rounded bg-gray-50 hover:scale-105 transition-transform">SSLC: Sir Sivaswamy Balavidhyalaya Matric Higher Sec. School, Thirukattupalli (2019) – 66%</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Technical & Soft Skills</h2>
+      <div class="flex flex-wrap justify-center gap-8 text-5xl text-indigo-600 mb-6">
+        <i class="fab fa-python float" title="Python" data-aos="fade-up" data-aos-delay="200"></i>
+        <i class="fas fa-leaf float" title="Django" data-aos="fade-up" data-aos-delay="400"></i>
+        <i class="fab fa-html5 float" title="HTML" data-aos="fade-up" data-aos-delay="600"></i>
+        <i class="fab fa-css3-alt float" title="Tailwind" data-aos="fade-up" data-aos-delay="800"></i>
+        <i class="fab fa-js float" title="JavaScript" data-aos="fade-up" data-aos-delay="1000"></i>
+        <i class="fas fa-database float" title="MySQL" data-aos="fade-up" data-aos-delay="1200"></i>
+        <i class="fas fa-database float" title="MongoDB" data-aos="fade-up" data-aos-delay="1400"></i>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6 text-lg">
+        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded hover:scale-105 transition-transform">Problem Solving</span>
+        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded hover:scale-105 transition-transform">Logical Thinking</span>
+        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded hover:scale-105 transition-transform">Presentation</span>
+        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded hover:scale-105 transition-transform">Teamwork & Collaboration</span>
+        <span class="bg-indigo-100 text-indigo-700 px-4 py-2 rounded hover:scale-105 transition-transform">Adaptability</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20" data-aos="fade-up">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Projects</h2>
+      <div class="flex overflow-x-auto gap-6 px-6">
+        <div class="min-w-[300px] p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition-transform" data-aos="flip-left">
+          <h3 class="text-xl font-semibold mb-4">E-Commerce Website</h3>
+          <a href="https://github.com/yourrepo/ecommerce" target="_blank" class="px-4 py-2 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700">GitHub Code</a>
+        </div>
+        <div class="min-w-[300px] p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition-transform" data-aos="flip-right">
+          <h3 class="text-xl font-semibold mb-4">Bus Booking Website</h3>
+          <a href="https://github.com/yourrepo/bus-booking" target="_blank" class="px-4 py-2 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700">GitHub Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="container mx-auto text-center max-w-xl">
+      <h2 class="text-3xl font-bold mb-10">Achievements & Certifications</h2>
+      <ul class="space-y-4 text-left">
+        <li class="p-4 shadow rounded bg-white hover:scale-105 transition-transform">Basic Python – Certified at Infosys Springboard</li>
+        <li class="p-4 shadow rounded bg-white hover:scale-105 transition-transform">Django – Certified at Infosys Springboard</li>
+        <li class="p-4 shadow rounded bg-white hover:scale-105 transition-transform">Full Stack Development Internship – Techzar Info, Trichy</li>
+        <li class="p-4 shadow rounded bg-white hover:scale-105 transition-transform">Problem Solving – HackerRank</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Internship Section -->
+  <section id="internship" class="py-20" data-aos="fade-up">
+    <div class="container mx-auto text-center max-w-xl">
+      <h2 class="text-3xl font-bold mb-6">Internship</h2>
+      <p class="text-lg bg-gray-50 p-6 rounded shadow hover:scale-105 transition-transform">
+        Full Stack Development at <strong>Techzar InfoTech, Trichy</strong>, working on real-world web applications with responsive front-end and backend integration.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-50" data-aos="fade-up">
+    <div class="container mx-auto text-center max-w-lg">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <form action="https://formspree.io/f/mjkvqjga" method="POST" class="space-y-4">
+        <input type="text" name="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg hover:shadow-lg transition-all">
+        <input type="email" name="email" placeholder="Your Email" required class="w-full p-3 border rounded-lg hover:shadow-lg transition-all">
+        <textarea name="message" placeholder="Your Message" required class="w-full p-3 border rounded-lg hover:shadow-lg transition-all"></textarea>
+        <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-lg shadow hover:bg-indigo-700 hover:scale-105 transition-all duration-300">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-6 text-center" data-aos="fade-up">
+    © 2025 Vivek Hariraman V | All Rights Reserved
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100
+    });
+  </script>
+
+</body>
+</html>
